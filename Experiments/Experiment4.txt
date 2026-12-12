@@ -1,0 +1,10 @@
+
+EXPERIMENT 4: Collaboration and Remote Repositories
+
+Clone a remote Git repository to your local machine.
+
+Command:
+git clone https://github.com/username/repository.git
+
+Check repository status:
+git status

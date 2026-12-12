@@ -1,0 +1,10 @@
+
+EXPERIMENT 6: Git Tags and Releases
+
+Create a lightweight tag:
+
+git tag v1.0
+
+List tags:
+
+git tag

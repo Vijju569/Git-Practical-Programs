@@ -1,0 +1,5 @@
+EXPERIMENT 10: Analyzing Git History
+
+Display the last five commits:
+
+git log -5

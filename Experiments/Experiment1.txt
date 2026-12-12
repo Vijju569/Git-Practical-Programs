@@ -1,0 +1,8 @@
+EXPERIMENT 1: Setting Up and Basic Commands
+
+mkdir my_project
+cd my_project
+git init
+New-Item new_file.txt
+git add new_file.txt
+git commit -m "Initial commit - adding a new file"

@@ -1,0 +1,7 @@
+EXPERIMENT 11: Undoing Git Changes
+
+Undo changes introduced by a commit:
+
+git revert abc123
+
+Replace abc123 with the actual commit ID.

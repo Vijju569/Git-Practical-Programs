@@ -1,0 +1,14 @@
+
+EXPERIMENT 2: Creating and Managing Branches
+
+1. Create a new branch:
+git branch feature-branch
+
+2. Switch to master branch:
+git checkout master
+
+3. Merge feature-branch into master:
+git merge feature-branch
+
+4. Delete the feature branch:
+git branch -d feature-branch

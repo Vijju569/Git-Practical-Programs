@@ -1,0 +1,5 @@
+EXPERIMENT 8: Analyzing Git History
+
+View details of a specific commit:
+
+git show abc123

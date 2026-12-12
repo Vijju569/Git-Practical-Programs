@@ -1,0 +1,14 @@
+
+EXPERIMENT 3: Stashing Changes and Managing Branches
+
+1. Stash your changes:
+git stash save "Your stash message"
+
+2. Switch to another branch:
+git checkout feature-branch
+
+3. Apply the stashed changes:
+git stash apply
+
+4. Remove the applied stash:
+git stash drop

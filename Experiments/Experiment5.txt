@@ -1,0 +1,6 @@
+
+EXPERIMENT 5: Merge with Custom Commit Message
+
+git checkout master
+
+git merge --no-ff -m "Merging feature branch" feature-branch
